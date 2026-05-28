@@ -1,2 +1,7 @@
-# demo-arupac-sa
-Demo web para Arupac SA — diseñada por eterlab.
+# Arupac SA
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
